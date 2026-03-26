@@ -1,0 +1,20 @@
+2026/03/25 02:49:57 [worker] brian-desktop:30490  connecting to controller at localhost:9300  threads=1
+2026/03/25 02:49:57 [worker] job: algo=md5 chunk=10000 hb=5s checkpoint=5000
+2026/03/25 02:49:57 [worker] received unit 0  [0, 10000)
+2026/03/25 02:49:58 [worker] received unit 5  [50000, 60000)
+2026/03/25 02:49:59 [worker] received unit 8  [80000, 90000)
+2026/03/25 02:49:59 [worker] received unit 11  [110000, 120000)
+2026/03/25 02:50:00 [worker] received unit 14  [140000, 150000)
+2026/03/25 02:50:01 [worker] received unit 16  [160000, 170000)
+2026/03/25 02:50:02 [worker] received unit 19  [190000, 200000)
+2026/03/25 02:50:02 [worker] received unit 23  [230000, 240000)
+2026/03/25 02:50:03 [worker] received unit 25  [250000, 260000)
+2026/03/25 02:50:04 [worker] received unit 28  [280000, 290000)
+2026/03/25 02:50:05 [worker] received unit 31  [310000, 320000)
+2026/03/25 02:50:05 [worker] received unit 34  [340000, 350000)
+2026/03/25 02:50:06 [worker] received unit 37  [370000, 380000)
+2026/03/25 02:50:07 [worker] received unit 40  [400000, 410000)
+2026/03/25 02:50:07 [worker] STOP received during crack: found=true pw="9?9"
+2026/03/25 02:50:07 [worker] reader: EOF
+2026/03/25 02:50:07 [worker] received STOP – password found: "9?9"
+2026/03/25 02:50:07 [worker] brian-desktop:30490 exiting  total_tested=132999  elapsed=10.156s

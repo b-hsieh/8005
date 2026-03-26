@@ -1,0 +1,13 @@
+# test shadow file – *_user entries use password "cat" (idx 18821)
+#                  – *_bench entries use password "9?9" (idx 393244, 78.7% through space)
+yescrypt_user:$y$j9T$testsalt$VNJ6QfJWPw34FdIovp4F8ZtjsaJr3F/FBqaILc91H53:19000:0:99999:7:::
+bcrypt_user:$2a$12$BLPxtgdPClgSrRiP8UlbtezDbXdO3jTiqkhOV35yRK49jUXoha4YS:19000:0:99999:7:::
+bcrypt_user_fast:$2a$04$Xve8TUYv6hyLw1TkGXN8KOzdlJ.reeCis1B4vVEZ2yKr3rI0cJVQm:19000:0:99999:7:::
+sha512_user:$6$testsalt$pwiq.NImRy8euZ1y4uzFTPiejqCc4kz4vEqqjz7q5JMkmidz1HrgIm/vOjLeiKP.VG9DS270cLxdxAeRbzCK/.:19000:0:99999:7:::
+sha256_user:$5$testsalt$AtqSnh9.6ikQh4WpxXNYD/iJaNZkY3Bkxt6sBDuMio9:19000:0:99999:7:::
+md5_user:$1$testsalt$7e4lUzikAhrXPR..ee4lI/:19000:0:99999:7:::
+yescrypt_bench:$y$j9T$testsalt$grcRdQUebDOUymJoQtrRoDZeZcInZ/c4.3RP0jM2Ls1:19000:0:99999:7:::
+bcrypt_bench:$2a$04$Xve8TUYv6hyLw1TkGXN8KOiSx0zDHy5Bd/TAx.wNWfqGE3.O96Gjm:19000:0:99999:7:::
+sha512_bench:$6$testsalt$91VOuVSCWo2dAjd0bISONozejhjAcpglgWndMTeBh18Fa8nFxKUh1ZujmuDQcvJO3O7qHc.iYRf5AzoT2Z5gJ1:19000:0:99999:7:::
+sha256_bench:$5$testsalt$g9.mmMDMATQpRxG1sbbuA7B.jbmXK1JPf.H7WBby56.:19000:0:99999:7:::
+md5_bench:$1$testsalt$Vj.rrTpO0ME2013vCQZ0R/:19000:0:99999:7:::

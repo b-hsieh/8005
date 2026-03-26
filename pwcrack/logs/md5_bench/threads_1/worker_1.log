@@ -1,0 +1,19 @@
+2026/03/25 02:49:57 [worker] brian-desktop:30489  connecting to controller at localhost:9300  threads=1
+2026/03/25 02:49:57 [worker] job: algo=md5 chunk=10000 hb=5s checkpoint=5000
+2026/03/25 02:49:57 [worker] received unit 1  [10000, 20000)
+2026/03/25 02:49:58 [worker] received unit 3  [30000, 40000)
+2026/03/25 02:49:59 [worker] received unit 6  [60000, 70000)
+2026/03/25 02:49:59 [worker] received unit 9  [90000, 100000)
+2026/03/25 02:50:00 [worker] received unit 12  [120000, 130000)
+2026/03/25 02:50:01 [worker] received unit 15  [150000, 160000)
+2026/03/25 02:50:02 [worker] received unit 18  [180000, 190000)
+2026/03/25 02:50:02 [worker] received unit 21  [210000, 220000)
+2026/03/25 02:50:03 [worker] received unit 24  [240000, 250000)
+2026/03/25 02:50:04 [worker] received unit 27  [270000, 280000)
+2026/03/25 02:50:05 [worker] received unit 30  [300000, 310000)
+2026/03/25 02:50:05 [worker] received unit 33  [330000, 340000)
+2026/03/25 02:50:06 [worker] received unit 36  [360000, 370000)
+2026/03/25 02:50:07 [worker] received unit 39  [390000, 400000)
+2026/03/25 02:50:07 [worker] FOUND password: "9?9"
+2026/03/25 02:50:07 [worker] brian-desktop:30489 exiting  total_tested=133244  elapsed=10.156s
+2026/03/25 02:50:07 [worker] reader: read tcp [::1]:51218->[::1]:9300: use of closed network connection

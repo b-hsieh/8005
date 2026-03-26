@@ -1,0 +1,52 @@
+2026/03/25 02:49:57 [controller] parsing shadow file test_shadow for user md5_bench
+2026/03/25 02:49:57 [controller] algorithm=md5  parse_time=0.000s
+2026/03/25 02:49:57 [controller] listening on :9300  (setup=0.000s)
+2026/03/25 02:49:57 [controller] worker registered: brian-desktop:30490 (threads=1)  dispatch_latency=303.000ms
+2026/03/25 02:49:57 [controller] worker registered: brian-desktop:30489 (threads=1)  dispatch_latency=303.000ms
+2026/03/25 02:49:57 [controller] worker registered: brian-desktop:30491 (threads=1)  dispatch_latency=303.000ms
+2026/03/25 02:49:58 [checkpoint] worker=brian-desktop:30491 unit=2 progress=6383
+2026/03/25 02:49:58 [checkpoint] worker=brian-desktop:30490 unit=0 progress=6227
+2026/03/25 02:49:58 [checkpoint] worker=brian-desktop:30489 unit=1 progress=6397
+2026/03/25 02:49:58 [checkpoint] worker=brian-desktop:30489 unit=3 progress=6666
+2026/03/25 02:49:58 [checkpoint] worker=brian-desktop:30491 unit=4 progress=6550
+2026/03/25 02:49:58 [checkpoint] worker=brian-desktop:30490 unit=5 progress=6455
+2026/03/25 02:49:59 [checkpoint] worker=brian-desktop:30489 unit=6 progress=6551
+2026/03/25 02:49:59 [checkpoint] worker=brian-desktop:30491 unit=7 progress=6635
+2026/03/25 02:49:59 [checkpoint] worker=brian-desktop:30490 unit=8 progress=6526
+2026/03/25 02:50:00 [checkpoint] worker=brian-desktop:30489 unit=9 progress=6511
+2026/03/25 02:50:00 [checkpoint] worker=brian-desktop:30491 unit=10 progress=6427
+2026/03/25 02:50:00 [checkpoint] worker=brian-desktop:30490 unit=11 progress=6653
+2026/03/25 02:50:01 [checkpoint] worker=brian-desktop:30489 unit=12 progress=6660
+2026/03/25 02:50:01 [checkpoint] worker=brian-desktop:30491 unit=13 progress=6399
+2026/03/25 02:50:01 [checkpoint] worker=brian-desktop:30490 unit=14 progress=6598
+2026/03/25 02:50:01 [checkpoint] worker=brian-desktop:30489 unit=15 progress=6649
+2026/03/25 02:50:01 [checkpoint] worker=brian-desktop:30490 unit=16 progress=6525
+2026/03/25 02:50:01 [checkpoint] worker=brian-desktop:30491 unit=17 progress=6395
+2026/03/25 02:50:02 [heartbeat] worker=brian-desktop:30489 delta=61867 total_approx=61867 rate=13170/s unit=18
+2026/03/25 02:50:02 [heartbeat] worker=brian-desktop:30490 delta=61049 total_approx=122916 rate=12996/s unit=19
+2026/03/25 02:50:02 [heartbeat] worker=brian-desktop:30491 delta=60835 total_approx=183751 rate=12950/s unit=20
+2026/03/25 02:50:02 [checkpoint] worker=brian-desktop:30489 unit=18 progress=6541
+2026/03/25 02:50:02 [checkpoint] worker=brian-desktop:30490 unit=19 progress=6489
+2026/03/25 02:50:02 [checkpoint] worker=brian-desktop:30491 unit=20 progress=6645
+2026/03/25 02:50:03 [checkpoint] worker=brian-desktop:30489 unit=21 progress=6623
+2026/03/25 02:50:03 [checkpoint] worker=brian-desktop:30491 unit=22 progress=6371
+2026/03/25 02:50:03 [checkpoint] worker=brian-desktop:30490 unit=23 progress=6606
+2026/03/25 02:50:04 [checkpoint] worker=brian-desktop:30489 unit=24 progress=6575
+2026/03/25 02:50:04 [checkpoint] worker=brian-desktop:30490 unit=25 progress=6637
+2026/03/25 02:50:04 [checkpoint] worker=brian-desktop:30491 unit=26 progress=6414
+2026/03/25 02:50:04 [checkpoint] worker=brian-desktop:30489 unit=27 progress=6617
+2026/03/25 02:50:04 [checkpoint] worker=brian-desktop:30490 unit=28 progress=6599
+2026/03/25 02:50:05 [checkpoint] worker=brian-desktop:30491 unit=29 progress=6572
+2026/03/25 02:50:05 [checkpoint] worker=brian-desktop:30489 unit=30 progress=6630
+2026/03/25 02:50:05 [checkpoint] worker=brian-desktop:30490 unit=31 progress=6605
+2026/03/25 02:50:05 [checkpoint] worker=brian-desktop:30491 unit=32 progress=6522
+2026/03/25 02:50:06 [checkpoint] worker=brian-desktop:30489 unit=33 progress=6582
+2026/03/25 02:50:06 [checkpoint] worker=brian-desktop:30490 unit=34 progress=6665
+2026/03/25 02:50:06 [checkpoint] worker=brian-desktop:30491 unit=35 progress=6511
+2026/03/25 02:50:07 [checkpoint] worker=brian-desktop:30489 unit=36 progress=6448
+2026/03/25 02:50:07 [checkpoint] worker=brian-desktop:30490 unit=37 progress=6501
+2026/03/25 02:50:07 [heartbeat] worker=brian-desktop:30490 delta=65947 total_approx=249698 rate=13190/s unit=37
+2026/03/25 02:50:07 [heartbeat] worker=brian-desktop:30491 delta=65219 total_approx=314917 rate=13044/s unit=38
+2026/03/25 02:50:07 [heartbeat] worker=brian-desktop:30489 delta=65426 total_approx=380343 rate=13085/s unit=36
+2026/03/25 02:50:07 [checkpoint] worker=brian-desktop:30491 unit=38 progress=6669
+2026/03/25 02:50:07 [controller] *** FOUND: "9?9" by worker brian-desktop:30489 (idx=393244) ***
